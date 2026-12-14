@@ -81,24 +81,23 @@ MongoDB stores task information. Mongoose is used to define the task schema and 
 
 ## 5. Project Structure
 
+## 5. Project Structure
+
+```text
 task-management-system/
 │
 ├── backend/
 │   ├── config/
 │   │   └── db.js
-│   │
 │   ├── controllers/
 │   │   └── taskController.js
-│   │
 │   ├── models/
 │   │   └── Task.js
-│   │
 │   ├── routes/
 │   │   └── taskRoutes.js
-│   │
 │   ├── server.js
 │   ├── package.json
-│   └── .env
+│   └── .env.example
 │
 ├── frontend/
 │   ├── public/
@@ -108,12 +107,13 @@ task-management-system/
 │   │   ├── App.css
 │   │   ├── main.jsx
 │   │   └── index.css
-│   │
-│   ├── package.json
-│   └── index.html
+│   ├── index.html
+│   └── package.json
 │
 ├── .gitignore
 └── README.md
+```
+
 
 ## 6. Installation and Setup
 
