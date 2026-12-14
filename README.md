@@ -81,8 +81,6 @@ MongoDB stores task information. Mongoose is used to define the task schema and 
 
 ## 5. Project Structure
 
-## 5. Project Structure
-
 ```text
 task-management-system/
 │
