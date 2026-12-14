@@ -103,30 +103,25 @@ task-management-system/
 │
 ├── backend/
 │   ├── config/
-│   │   └── db.js
 │   ├── controllers/
-│   │   └── taskController.js
 │   ├── models/
-│   │   └── Task.js
 │   ├── routes/
-│   │   └── taskRoutes.js
+│   ├── .env
 │   ├── server.js
-│   ├── package.json
-│   └── .env.example
-│
-├── frontend/
-│   ├── public/
-│   ├── src/
-│   │   ├── assets/
-│   │   ├── App.jsx
-│   │   ├── App.css
-│   │   ├── main.jsx
-│   │   └── index.css
-│   ├── index.html
 │   └── package.json
 │
-├── .gitignore
-└── README.md
+├── frontend/
+│   ├── src/
+│   ├── public/
+│   └── package.json
+│
+├── screenshots/
+│   ├── dashboard.png
+│   ├── add-task.png
+│   └── my-tasks.png
+│
+├── README.md
+└── .gitignore
 ```
 
 
