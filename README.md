@@ -23,7 +23,24 @@ The application follows a client-server architecture, with React handling the us
 - **Data Persistence:** Store task information in MongoDB so that data remains available after refreshing the application.
 - **Validation and Error Handling:** Handle invalid input, missing tasks, and API errors.
 
-## 3. Technologies Used
+## 3. Application Screenshots
+
+### Dashboard
+Displays the overall task summary, including total tasks, pending tasks, in-progress tasks, and completed tasks.
+
+![Dashboard](screenshots/dashboard.png)
+
+### Add Task
+Allows users to create tasks by entering a title, description, priority, and due date.
+
+![Add Task](screenshots/add-task.png)
+
+### My Tasks
+Displays the available tasks with their priority, status, due date, and options to edit, update, or delete tasks.
+
+![My Tasks](screenshots/my-tasks.png)
+
+## 4. Technologies Used
 
 | Technology | Purpose |
 |---|---|
@@ -39,7 +56,7 @@ The application follows a client-server architecture, with React handling the us
 | Git and GitHub | Version control and source code management |
 | CodeZero | AI-assisted development and code review |
 
-## 4. Application Architecture
+## 5. Application Architecture
 
 The application follows a three-layer client-server architecture.
 
@@ -79,7 +96,7 @@ The Node.js and Express.js backend provides RESTful APIs for performing CRUD ope
 
 MongoDB stores task information. Mongoose is used to define the task schema and interact with the database.
 
-## 5. Project Structure
+## 6. Project Structure
 
 ```text
 task-management-system/
@@ -113,7 +130,7 @@ task-management-system/
 ```
 
 
-## 6. Installation and Setup
+## 7. Installation and Setup
 
 ### Prerequisites
 
@@ -187,7 +204,7 @@ Open the following URL in your browser:
 
 Make sure both frontend and backend servers are running.
 
-## 7. REST API Endpoints
+## 8. REST API Endpoints
 
 Base URL: `http://localhost:5000/api/tasks`
 
@@ -211,7 +228,7 @@ Base URL: `http://localhost:5000/api/tasks`
 }
 ```
 
-## 8. Testing and Validation
+## 9. Testing and Validation
 
 The application was tested through the following workflows:
 
@@ -227,7 +244,7 @@ The application was tested through the following workflows:
 
 Postman was used to test backend API requests and JSON responses. The frontend was tested through browser interactions.
 
-## 9. AI Development Experience – CodeZero
+## 10. AI Development Experience – CodeZero
 
 CodeZero, the AI-assisted VS Code extension by Frigga Labs, was used during the development process to understand the project structure, review backend implementation, and identify potential improvements.
 
@@ -257,7 +274,7 @@ CodeZero was used as a development assistant for understanding, reviewing, and i
 
 The suggested changes were reviewed and verified independently. The application workflows and API responses were tested to understand how the implementation works rather than relying blindly on AI-generated suggestions.
 
-## 10. Known Limitations
+## 11. Known Limitations
 
 - The application currently does not include user authentication or role-based access.
 - Tasks are not separated between individual users.
@@ -265,7 +282,7 @@ The suggested changes were reviewed and verified independently. The application 
 - The frontend and backend are configured for local development.
 - Automated unit and integration test suites have not yet been added.
 
-## 11. Future Enhancements
+## 12. Future Enhancements
 
 - User registration and login.
 - User-specific task management.
@@ -276,7 +293,7 @@ The suggested changes were reviewed and verified independently. The application 
 - Automated testing.
 - Cloud deployment.
 
-## 12. GitHub Repository
+## 13. GitHub Repository
 
 **Project:** Task Management System
 
@@ -284,7 +301,7 @@ The suggested changes were reviewed and verified independently. The application 
 
 The repository contains the frontend and backend source code, along with the project documentation.
 
-## 13. Conclusion
+## 14. Conclusion
 
 The Task Management System demonstrates the development of a full-stack web application using the MERN stack. It provides essential task management operations through a React-based interface, RESTful APIs, and MongoDB database integration.
 
